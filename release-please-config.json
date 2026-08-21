@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "release-type": "simple",
+  "include-component-in-tag": false,
+  "include-v-in-tag": true,
+  "bootstrap-sha": "c08d9b7b17819e5be81d3bc7cd00b29187ba4f37",
+  "packages": {
+    ".": {
+      "package-name": "OneLiteFeatherRAGBot",
+      "changelog-path": "CHANGELOG.md",
+      "extra-files": [
+        {
+          "type": "generic",
+          "path": "pyproject.toml"
+        },
+        {
+          "type": "generic",
+          "path": "charts/discord-rag-bot/Chart.yaml"
+        }
+      ]
+    }
+  }
+}
